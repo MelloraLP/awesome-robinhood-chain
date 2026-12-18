@@ -12,3 +12,4 @@ already in the README do not need a line here.
 
 ## Leads
 
+- AgentOS — https://useagentos.dev — https://github.com/use-agent-os/agent-os — Open-source (Apache-2.0) local-first AI agent that swaps, bridges and runs scheduled DCA on Base and Robinhood Chain, with keys in a local encrypted vault and spending limits enforced by the gateway.
